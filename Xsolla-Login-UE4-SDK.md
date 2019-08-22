@@ -36,11 +36,18 @@ You can complete the following settings using the Github repository or Unreal En
 
 To configure via [Unreal Engine Marketplace](https://www.unrealengine.com/marketplace/en-US/store):
 
-1. Download the asset from [Unity Assets Store](https://assetstore.unity.com/packages/tools/integration/xsolla-login-sdk-145141).
-2. Go to **Epic Games Launcher > Unreal Engine** > Marketplace** and search for **Xsolla Store SDK** there.
+1. Download the [Epic Games Launcher](https://www.epicgames.com/unrealtournament/download).
+2. Go to **Epic Games Launcher > Unreal Engine > Marketplace** and search for **Xsolla Store SDK** there.
 3. **Download** the plugin and **Install to Engine**.
-4. Go to **Windows > Xsolla > Edit Settings >Inspector** and fill in the **Login ID**, shown in Publisher Account > Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
-5. Launch the scene of the game. 
+4. Open your UE project in Unreal Editor.
+5. **For Blueprint projects only**:
+    1. Compile your UE project.
+    2. Go to the **Content Browser** and add a New C++ Class with the None parent node.
+6. Go to **Window > Plugins > Installed >Xsolla Store SDK** 
+
+
+and fill in the **Login ID**, shown in Publisher Account > Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
+> 5. Launch the scene of the game. 
 6. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
 7. Design the user interface following the [tutorials](https://unity3d.com/ru/learn/tutorials/s/user-interface-ui).
 8. Set up [events processing](#setting-up-events-processing).
