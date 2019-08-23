@@ -48,7 +48,7 @@ To configure via [Unreal Engine Marketplace](https://www.unrealengine.com/market
 8. Go to **Content Browser > View Options** and put the ticks to the **Show Engine Content** and *Show Plugin Content* checkbox.
 9. Go to **Content Browser > Xsolla Content > Maps** and launch the scene of the game. 
 10. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
-11. Design the user interface following the [tutorials](https://unity3d.com/ru/learn/tutorials/s/user-interface-ui).
+11. Design the user interface following the [documentation](https://docs.unrealengine.com/en-US/Engine/UMG/index.html).
 12. Set up [events processing](#setting-up-events-processing).
 
 To configure via Github repository:
@@ -64,7 +64,7 @@ To configure via Github repository:
 7. Go to **Content Browser > View Options** and put the ticks to the **Show Engine Content** and *Show Plugin Content* checkbox.
 8. Go to **Content Browser > Xsolla Content > Maps** and launch the scene of the game.
 9. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
-10. Design the user interface following the [tutorials](https://unity3d.com/ru/learn/tutorials/s/user-interface-ui).
+10. Design the user interface following the [documentation](https://docs.unrealengine.com/en-US/Engine/UMG/index.html).
 11. Set up [events processing](#setting-up-events-processing).
 
 
