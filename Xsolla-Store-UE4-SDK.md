@@ -60,7 +60,7 @@ To configure via [Unreal Engine Marketplace](https://www.unrealengine.com/market
 9. Go to **Content Browser > Xsolla Content > Maps** and launch the scene of the game. 
 10. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
 11. Design the user interface following the [tutorials](https://unity3d.com/ru/learn/tutorials/s/user-interface-ui).
-12. Set up [events processing](#setting-up-events-processing).
+12. Set up [events processing](https://github.com/Anna7744/SummerSchool/wiki/Xsolla-Login-UE4-SDK#setting-up-events-processing).
 13. Go to **Asset > Xsolla > Demo > Login Demo > Scenes > Login**  and create a new user. The user’s email must match the Owner’s email at **Publisher Account > Company settings > Users**. Check for confirmation email.
 14. [Test the payment process](#test-the-payment-process).
 
