@@ -19,16 +19,16 @@ To integrate Login Unity SDK:
     2. Go to General settings > URL block.
     3. Specify the Callback URL to redirect the user to after authentication.
     4. Select the Xsolla storage in the User data storage block.
-> 2. [Set up](#installing-and-Setting-up-the-Plugin) the asset for your UE4 project.
+2. [Set up](#installing-and-Setting-up-the-Plugin) the _`asset`_ for your UE4 project.
 
-> ### Demo
-> The integration demo is available in the Xsolla Content > Maps > Demo folder. You can use it as an example.
-> Default values for the Login Demo Scene:
+### Demo
+The integration demo is available in the **Content Browser > Xsolla Content > Demo folder**. You can use it as an example.
+Default values for the Login Demo Scene:
 
-> Login ID: e6dfaac6-78a8-11e9-9244-42010aa80004
-> username: xsolla
-> Email: support@xsolla.com
-> Password: xsolla
+Login ID: e6dfaac6-78a8-11e9-9244-42010aa80004
+username: xsolla
+Email: support@xsolla.com
+Password: xsolla
 
 ### Installing and Setting up the Plugin
 
