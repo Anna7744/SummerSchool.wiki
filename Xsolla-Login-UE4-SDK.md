@@ -52,13 +52,18 @@ To configure via [Unreal Engine Marketplace](https://www.unrealengine.com/market
 
 To configure via Github repository:
 
-1. **Clone** or **Download** **Xsolla Store Unity Asset** repository on Github.
-2. Add a folder with **Xsolla Store Unity Asset** to your Unity project.
-3. Go to **Windows > Xsolla > Edit Settings >Inspector** and fill in the **Login ID**, shown in Publisher Account > Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
-4. Launch the scene of the game. 
-5. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
-6. Design the user interface following the [tutorials](https://unity3d.com/ru/learn/tutorials/s/user-interface-ui).
-7. Set up [events processing](#setting-up-events-processing).
+1. **Clone** or **Download** **Xsolla Store SDK** repository on Github.
+2. Add a folder with **Xsolla Store SDK** to your Unity project.
+3. Open your UE project in Unreal Editor.
+4. **For Blueprint projects only**:
+    1. Compile your UE project.
+    2. Go to the **Content Browser** and add a New C++ Class with the None parent node.
+5. Go to **Settings > Plugins > Installed >Xsolla Store SDK** and put the tick to the **Enabled** checkbox, and save the settings by **Restart Now** button
+6. Go to **Settings > Project Settings > Plugins > Xsolla Login SDK**  and fill in the Login ID, shown in Publisher Account > Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
+7. Launch the scene of the game. 
+8. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
+9. Design the user interface following the [tutorials](https://unity3d.com/ru/learn/tutorials/s/user-interface-ui).
+10. Set up [events processing](#setting-up-events-processing).
 
 
 
