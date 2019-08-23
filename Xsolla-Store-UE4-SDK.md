@@ -20,8 +20,8 @@ To integrate Store UE4 SDK:
          4. Prices in real and virtual currencies.
          5. Image.
     4. Turn on group display in Store.
-2.  Download the asset from **Unity Assets Store** or **Github**.
-3.  [Set up](#installing-and-Setting-up-the-Plugin) the asset for your Unity project.
+2.  Download the asset from **Epic Games Launcher** or **Github**.
+3.  [Set up](#installing-and-Setting-up-the-Plugin) the plugin for your Unity project.
 
 
 ## Demo
@@ -61,7 +61,7 @@ To configure via [Unreal Engine Marketplace](https://www.unrealengine.com/market
 10. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
 11. Design the user interface following the [tutorials](https://unity3d.com/ru/learn/tutorials/s/user-interface-ui).
 12. Set up [events processing](https://github.com/Anna7744/SummerSchool/wiki/Xsolla-Login-UE4-SDK#setting-up-events-processing).
-13. Go to **Asset > Xsolla > Demo > Login Demo > Scenes > Login**  and create a new user. The user’s email must match the Owner’s email at **Publisher Account > Company settings > Users**. Check for confirmation email.
+13. Go to **Content Browser > Xsolla Content > Demo > Maps > Login Demo**  and create a new user. The user’s email must match the Owner’s email at **Publisher Account > Company settings > Users**. Check for confirmation email.
 14. [Test the payment process](#test-the-payment-process).
 
 
@@ -80,7 +80,7 @@ To configure via Github repository:
 9. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
 10. Design the user interface following the [tutorials](https://unity3d.com/ru/learn/tutorials/s/user-interface-ui).
 11. Set up [events processing](#setting-up-events-processing).
-12. Go to **Asset > Xsolla > Demo > Login Demo > Scenes > Login**  and create a new user. The user’s email must match the Owner’s email at **Publisher Account > Company settings > Users**. Check for confirmation email.
+12. Go to **Content Browser > Xsolla Content > Demo > Maps > Login Demo**  and create a new user. The user’s email must match the Owner’s email at **Publisher Account > Company settings > Users**. Check for confirmation email.
 13. [Test the payment process](#test-the-payment-process).
 
 ## Testing the payment process
@@ -90,9 +90,7 @@ By default all payments are in the sandbox mode and you can use a test bank card
 
 [List of bank cards to be used for testing](https://developers.xsolla.com/api/v2/pay-station/#api_payment_ui_test_cards)
 
-To test the payment process by making real payments, be sure that you have a signed contract with Xsolla and removed the tick from the **sandbox mode** checkbox.
-
-## Setting up SDK Methods
+To test the payment process by making real payments, be sure that you have a signed contract with Xsolla and removed the tick from the **sandbox mode** checkbox in the **Project Settings**.
 
 ## Xsolla Store SDK Nodes
 
