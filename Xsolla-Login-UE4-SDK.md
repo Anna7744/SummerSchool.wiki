@@ -26,8 +26,11 @@ The integration demo is available in the **Content Browser > Xsolla Content > De
 Default values for the Login Demo Scene:
 
 Login ID: e6dfaac6-78a8-11e9-9244-42010aa80004
+
 username: xsolla
+
 Email: support@xsolla.com
+
 Password: xsolla
 
 ### Installing and Setting up the Plugin
