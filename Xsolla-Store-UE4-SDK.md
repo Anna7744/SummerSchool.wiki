@@ -20,7 +20,7 @@ To integrate Store UE4 SDK:
          4. Prices in real and virtual currencies.
          5. Image.
     4. Turn on group display in Store.
-2.  Download the asset from **Epic Games Launcher** or **Github**.
+2.  Download the plugin for the Unreal Engine project from **Unreal Engine Marketplace** or **Github**.
 3.  [Set up](#installing-and-Setting-up-the-Plugin) the plugin for your Unity project.
 
 
