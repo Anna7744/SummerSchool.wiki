@@ -26,13 +26,12 @@ Xsolla UE4 SDK is used to integrate Xsolla products with apps based on the [Unre
 
 ## Prerequisites
 
-1.[Epic Games Launcher](https://www.epicgames.com/unrealtournament/download).
+1. [Epic Games Launcher](https://www.epicgames.com/unrealtournament/download).
 2. Create a new UE4 project.
 3. Register an Xsolla [Publisher Account](https://publisher.xsolla.com/signup?integration_type=SDKCart).
 4. Create and set up a Publisher Account project:
     1. Go to Projects and click **Create new project**.
     2. In setup mode, add **Project name** and click **Create**.
     3. Go to **Project settings > Integration settings** and check that **Tokenless integration** is disabled.
-
 6. Go to the [wiki](https://github.com/xsolla/store-ue4-sdk/wiki) to learn how to integrate Xsolla products using  **Xsolla Store SDK for Unreal Engine 4**. 
 
