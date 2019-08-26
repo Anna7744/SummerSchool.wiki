@@ -1,6 +1,6 @@
 Xsolla Store UE4 SDK is used to integrate [Xsolla Store API](https://storeapi.docs.stoplight.io/) methods with apps based on [Unity](https://unity.com/).
 
-Before using the asset, you need to set up Store and Login in your Publisher Account.
+Before using the plugin, you need to set up Store and Login in your Publisher Account.
 For the integration you will need **Project ID**, shown in Project settings >Project ID and **Login ID**, shown in Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
 
 
@@ -35,7 +35,7 @@ Launch the **Login Demo scene**. If the authentication succeeds, the **Store Dem
 
 Default values for the Login Demo Scene:
 * Login ID: e6dfaac6-78a8-11e9-9244-42010aa80004
-* username: xsolla
+* Username: xsolla
 * Email: support@xsolla.com
 * Password: xsolla
 * Project ID = 44056
