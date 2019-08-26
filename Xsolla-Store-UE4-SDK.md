@@ -55,7 +55,7 @@ To configure via [Unreal Engine Marketplace](https://www.unrealengine.com/market
     1. Compile your UE project.
     2. Go to the **Content Browser** and add a New C++ Class with the None parent node.
 6. Go to **Settings > Plugins > Installed >Xsolla Store SDK** and put the tick to the **Enabled** checkbox, and save the settings by **Restart Now** button
-7. Go to **Settings > Project Settings > Plugins > Xsolla Login SDK**  and fill in the Login ID, shown in Publisher Account > Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
+7. Go to **Settings > Project Settings > Plugins > Xsolla Login SDK**  and fill in the **Project ID**, shown in Publisher Account > Project settings > Project ID  and the **Login ID**, shown in Publisher Account > Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
 8. Go to **Content Browser > View Options** and put the ticks to the **Show Engine Content** and **Show Plugin Content** checkbox.
 9. Go to **Content Browser > Xsolla Content > Maps** and launch the scene of the game. 
 10. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
@@ -74,7 +74,7 @@ To configure via Github repository:
     1. Compile your UE project.
     2. Go to the **Content Browser** and add a New C++ Class with the None parent node.
 5. Go to **Settings > Plugins > Installed >Xsolla Store SDK** and put the tick to the **Enabled** checkbox, and save the settings by **Restart Now** button
-6. Go to **Settings > Project Settings > Plugins > Xsolla Login SDK**  and fill in the Login ID, shown in Publisher Account > Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
+6. Go to **Settings > Project Settings > Plugins > Xsolla Login SDK**  and fill in the **Project ID**, shown in Publisher Account > Project settings > Project ID  and the **Login ID**, shown in Publisher Account > Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
 7. Go to **Content Browser > View Options** and put the ticks to the **Show Engine Content** and **Show Plugin Content** checkbox.
 8. Go to **Content Browser > Xsolla Content > Maps** and launch the scene of the game.
 9. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
