@@ -13,7 +13,7 @@ The solution works for:
 * storing user data at Xsolla’s side
 * authentication via email/username and password
 
-To integrate Login Unity SDK:
+To integrate Login UE4 SDK:
 1. Set up Login in your Publisher Account:
     1. Create a new Login and specify a Login name.
     2. Go to General settings > URL block.
@@ -54,7 +54,7 @@ To configure via [Unreal Engine Marketplace](https://www.unrealengine.com/market
 To configure via Github repository:
 
 1. **Clone** or **Download** **Xsolla Store SDK** repository on Github.
-2. Add a folder with **Xsolla Store SDK** to your Unity project.
+2. Add a folder with **Xsolla Store SDK** to your UE project.
 3. Open your UE project in Unreal Editor.
 4. **For Blueprint projects only**:
     1. Compile your UE project.
