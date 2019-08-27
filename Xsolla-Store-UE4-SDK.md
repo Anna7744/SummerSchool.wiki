@@ -26,14 +26,16 @@ To integrate Store UE4 SDK:
 
 ## Demo
 
-The integration demo is available in the **Content Browser > Xsolla Content > Demo** folder. You can use it as an example.
+The integration demo is available in the **Content Browser > Xsolla Content > Maps** folder. You can use it as an example.
 
 By default, demo uses Xsolla **Project ID** and **Login  ID** of pre-set Publisher Account project that has fully configured store.
-Launch the **Login Demo scene**. If the authentication succeeds, the **Store Demo scene** will be opened for the default user and user’s pre-configured project.
 
+3 Demo maps are provided:
+* **Demo_Login** with use of the Login module only.
+* **Demo_Store** with use of the Store module only. No registration required to test the Store.
+* **Demo** with Login and Store modules connected.
 
-
-Default values for the Login Demo Scene:
+Default values for the Demo maps:
 * Login ID: e6dfaac6-78a8-11e9-9244-42010aa80004
 * Username: xsolla
 * Email: support@xsolla.com
@@ -57,7 +59,7 @@ To configure via [Unreal Engine Marketplace](https://www.unrealengine.com/market
 6. Go to **Settings > Plugins > Installed >Xsolla Store SDK** and put the tick to the **Enabled** checkbox, and save the settings by **Restart Now** button
 7. Go to **Settings > Project Settings > Plugins > Xsolla Login SDK**  and fill in the **Project ID**, shown in Publisher Account > Project settings > Project ID  and the **Login ID**, shown in Publisher Account > Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
 8. Go to **Content Browser > View Options** and put the ticks to the **Show Engine Content** and **Show Plugin Content** checkbox.
-9. Go to **Content Browser > Xsolla Content > Maps** and launch the scene of the game. 
+9. Go to **Content Browser > Xsolla Content > Maps** and launch the **Demo** map of the game. 
 10. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
 11. Design the user interface following the [documentation](https://docs.unrealengine.com/en-US/Engine/UMG/index.html).
 12. Set up [events processing](https://github.com/Anna7744/SummerSchool/wiki/Xsolla-Login-UE4-SDK#setting-up-events-processing).
@@ -76,7 +78,7 @@ To configure via Github repository:
 5. Go to **Settings > Plugins > Installed >Xsolla Store SDK** and put the tick to the **Enabled** checkbox, and save the settings by **Restart Now** button
 6. Go to **Settings > Project Settings > Plugins > Xsolla Login SDK**  and fill in the **Project ID**, shown in Publisher Account > Project settings > Project ID  and the **Login ID**, shown in Publisher Account > Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
 7. Go to **Content Browser > View Options** and put the ticks to the **Show Engine Content** and **Show Plugin Content** checkbox.
-8. Go to **Content Browser > Xsolla Content > Maps** and launch the scene of the game.
+8. Go to **Content Browser > Xsolla Content > Maps** and launch the **Demo** map of the game.
 9. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
 10. Design the user interface following the [documentation](https://docs.unrealengine.com/en-US/Engine/UMG/index.html).
 11. Set up [events processing](#setting-up-events-processing).
