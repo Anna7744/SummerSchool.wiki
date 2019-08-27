@@ -1,4 +1,4 @@
-Xsolla Store UE4 SDK is used to integrate [Xsolla Store API](https://storeapi.docs.stoplight.io/) methods with apps based on [Unity](https://unity.com/).
+Xsolla Store UE4 SDK is used to integrate [Xsolla Store API](https://storeapi.docs.stoplight.io/) methods with apps based on [Unreal Engine](https://www.unrealengine.com/).
 
 Before using the plugin, you need to set up Store and Login in your Publisher Account.
 For the integration you will need **Project ID**, shown in Project settings >Project ID and **Login ID**, shown in Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
@@ -21,7 +21,7 @@ To integrate Store UE4 SDK:
          5. Image.
     4. Turn on group display in Store.
 2.  Download the plugin for the Unreal Engine project from **Unreal Engine Marketplace** or **Github**.
-3.  [Set up](#installing-and-Setting-up-the-Plugin) the plugin for your Unity project.
+3.  [Set up](#installing-and-Setting-up-the-Plugin) the plugin for your UE project.
 
 
 ## Demo
@@ -68,7 +68,7 @@ To configure via [Unreal Engine Marketplace](https://www.unrealengine.com/market
 To configure via Github repository:
 
 1. **Clone** or **Download** **Xsolla Store SDK** repository on Github.
-2. Add a folder with **Xsolla Store SDK** to your Unity project.
+2. Add a folder with **Xsolla Store SDK** to your UE project.
 3. Open your UE project in Unreal Editor.
 4. **For Blueprint projects only**:
     1. Compile your UE project.
