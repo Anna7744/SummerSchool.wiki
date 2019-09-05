@@ -4,23 +4,23 @@
 
 #### Update Virtual Items
 
-Update list of virtual items available for configured project.
+Update the list of virtual items available for the configured project.
 
 
 #### Update Item Groups
 
-Update list of item groups.
+Update the list of item groups.
 
 *Input Data Pins*
 
 | Name          | Type  | Description                                                               |
 | :---          | :---  | :---                                                                      |
-| Locale        |string | (optional) Desired payment locale. Leave empty to use default value.      |
+| Locale        |string | (optional) Desired payment locale. Leave empty to use the default value.  |
 
 
 #### Update Inventory
 
-Update list of purchased virtual items.
+Update the list of purchased virtual items.
 
 *Input Data Pins*
 
@@ -39,9 +39,9 @@ Initiate item purchase session and fetch token for payment console.
 | :---          | :---  | :---                                                                      |
 | AuthToken     |string | User authorization token. **Required.**                                   |
 | ItemSKU       |string | Desired item SKU. **Required.**                                           |
-| Currency      |string | (optional) Desired payment currency. Leave empty to use default value.    |
-| Country       |string | (optional) Desired payment country ISO code. Leave empty to use default value.       |
-| Locale        |string | (optional) Desired payment locale. Leave empty to use default value.                 |
+| Currency      |string | (optional) Desired payment currency. Leave empty to use the default value.    |
+| Country       |string | (optional) Desired payment country ISO code. Leave empty to use the default value.       |
+| Locale        |string | (optional) Desired payment locale. Leave empty to use the default value.                 |
 
 
 #### Fetch Cart Payment Token
@@ -70,18 +70,18 @@ Open payment console for provided access token.
 
 #### Check Order
 
-Check pending order status by its id.
+Check a pending order status by its ID.
 
 *Input Data Pins*
 
 | Name          | Type  | Description                                                               |
 | :---          | :---  | :---                                                                      |
 | AuthToken     |string | User authorization token. **Required.**                                   |
-| OrderId       |int32  | Unique order id                                                           |
+| OrderId       |int32  | Unique order ID.                                                           |
 
 #### Create Cart
 
-Create new cart.
+Create a new cart.
 
 *Input Data Pins*
 
@@ -91,7 +91,7 @@ Create new cart.
 
 ####  Clear Cart
 
-Remove all items from cart.
+Remove all items from the cart.
 
 *Input Data Pins*
 
@@ -111,7 +111,7 @@ Update cart content.
 
 #### Add To art
 
-Add item to cart and change its quantity.
+Add an item to the cart and change its quantity.
 
 *Input Data Pins*
 
@@ -119,11 +119,11 @@ Add item to cart and change its quantity.
 | :---          | :---  | :---                                                                      |
 | AuthToken     |string | User authorization token. **Required.**                                   |
 | ItemSKU       |string | Desired item SKU. **Required.**                                           |
-| Quantity      |int32  | Quantity of item to be added **Required.**                                |
+| Quantity      |int32  | Quantity of the item that is being added. **Required.**                                |
 
 #### Remove From Cart
 
-Completely remove item from cart.
+Completely remove an item from the cart.
 
 *Input Data Pins*
 
@@ -137,17 +137,17 @@ Completely remove item from cart.
 
 #### Get Store Controller
 
-Gets **XsollaStoreController** to use the all store data access nodes. 
+Get **XsollaStoreController** to use all store data access nodes. 
 
 #### Get Virtual Items
 
-Get list of cached virtual items filtered by Category.
+Get the list of cached virtual items filtered by Category.
 
 *Input Data Pins*
 
 | Name          | Type  | Description                                                               |
 | :---          | :---  | :---                                                                      |
-| GroupFilter   |string | Group id to filter by. Leave empty to get **all items**                   |
+| GroupFilter   |string | Group ID to filter by. Leave empty to get **all items**.                  |
 
 <details><summary>Example</summary>
   <img src="Documentation/store_getvirtualitems.png"></img>
@@ -155,7 +155,7 @@ Get list of cached virtual items filtered by Category.
 
 #### Get Virtual Items Without Group
 
-Get list of cached virtual items without any Category provided.
+Get the list of cached virtual items without any Category provided.
 
 #### Get Items Data
 
@@ -185,13 +185,13 @@ Get cached inventory data.
   <img src="Documentation/store_getinventory.png"></img>
 </details>
 
-#### Get Pending Paystation Url
+#### Get Pending PayStation URL
 
-Get pending paystation url to be opened in browser.
+Get pending PayStation URL to be opened in browser.
 
 #### Get Currency Library
 
-Get currency-format data table.
+Get the currency-format data table.
 
 
 ### Utilities
@@ -204,8 +204,8 @@ Format store price using [currency-format library](https://github.com/xsolla/cur
 
 | Name          | Type  | Description                                                               |
 | :---          | :---  | :---                                                                      |
-| Amount        |float  | Money amount                                                              |
-| Currency      |string | Currencty to apply                                                        |
+| Amount        |float  | Amount of money                                                              |
+| Currency      |string | Currency to apply                                                        |
 
 <details><summary>Example</summary>
   <img src="Documentation/store_formatprice.png"></img>
